@@ -1,0 +1,21 @@
+TÍTULO
+Una llamada de 10 minutos apagó los casinos de Las Vegas 🎰📞
+
+DESCRIPCIÓN
+🎰📞 En septiembre de 2023, el grupo Scattered Spider buscó en LinkedIn a empleados de MGM Resorts, el gigante de hoteles y casinos de Las Vegas, llamó a su soporte informático haciéndose pasar por uno de ellos y, en una llamada de unos diez minutos, consiguió que le restablecieran el acceso. Según los propios atacantes, desde ahí entraron en Okta y Azure como administradores y el 11 de septiembre cifraron más de cien servidores con ransomware: se apagaron tragaperras, llaves de habitación, cajeros, reservas y la web. MGM se negó a pagar el rescate, mientras que Caesars, atacado semanas antes con un engaño parecido, pagó unos 15 millones de dólares según la prensa. A MGM le costó unos 100 millones de dólares y le robaron datos de clientes. En septiembre de 2025, la policía de Las Vegas detuvo a un menor por estos ataques. No hizo falta un virus sofisticado: bastó una llamada. Eso es la Capa 8.
+
+🔔 Síguenos en todas las redes como @byte_shield
+
+🎙️ Escucha el podcast Capa 8
+YouTube Music:
+https://music.youtube.com/playlist?list=PLZ0BaHabQNIo7V40nbRR8WVCN_WmNtbGT
+Spotify:
+https://open.spotify.com/show/01ELXGVS02ZGax6ZGNOaNk
+
+📖 Los libros de Wilfredo Gallego Penedo en Amazon
+Blindaje digital:
+https://www.amazon.es/s?k=Blindaje+digital+Wilfredo+Gallego+Penedo
+Tu vida en el limbo digital:
+https://www.amazon.es/s?k=Tu+vida+en+el+limbo+digital+Wilfredo+Gallego+Penedo
+
+#byte_shield #ciberseguridad #ingenieriasocial #historiascortas #capa8
