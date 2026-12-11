@@ -1,0 +1,25 @@
+# bloques: (id, [(texto en pantalla/subtítulo, texto hablado o None)])
+# Alerta vie 11 dic 2026: parche de emergencia de Microsoft para IIS (CVE-2026-105519) + NemesIIS se dispara a 3.247 servidores
+B = [
+ ("gancho", [("Ayer eran 400 servidores.", "Ayer eran cuatrocientos servidores."), ("Hoy son más de 3.000.", "Hoy son más de tres mil."), ("Y Microsoft saca un parche de emergencia.", "Y Máicrosoft saca un parche de emergencia.")]),
+ ("intro", [("Alerta diaria.", None), ("Segundo fallo de los servidores web de Microsoft atacado en una sola semana.", "Segundo fallo de los servidores web de Máicrosoft atacado en una sola semana."),
+            ("Guarden este vídeo: al final, qué hacer.", None)]),
+ ("nemesis", [("Primero, NemesIIS, el fallo del que les hablé ayer.", "Primero, Némesis, el fallo del que les hablé ayer."),
+              ("Según The Hacker News, Huntress ya ve 3.247 servidores afectados en unas 2.945 organizaciones.", "Según De Jáker Nius, Jántres ya ve tres mil doscientos cuarenta y siete servidores afectados, en unas dos mil novecientas cuarenta y cinco organizaciones."),
+              ("Y Previdian cuenta más de 20.000 intentos de ataque desde 53 países.", "Y Previdian cuenta más de veinte mil intentos de ataque desde cincuenta y tres países.")]),
+ ("nuevo", [("Y ahora, uno nuevo: Microsoft ha lanzado un parche de emergencia para IIS.", "Y ahora, uno nuevo: Máicrosoft ha lanzado un parche de emergencia para i i ese."),
+            ("Es el programa que sirve las webs en los servidores Windows.", "Es el programa que sirve las webs en los servidores Uíndous."),
+            ("Tiene una gravedad de 8,1 sobre 10, y Microsoft confirma que ya se está atacando.", "Tiene una gravedad de ocho coma uno sobre diez, y Máicrosoft confirma que ya se está atacando.")]),
+ ("como", [("Basta una petición preparada, sin usuario ni contraseña.", None),
+           ("Afecta a webs que usan el inicio de sesión por formulario de ASP.NET, no a todas.", "Afecta a webs que usan el inicio de sesión por formulario de Ás pi dot net, no a todas."),
+           ("Según la configuración, el atacante puede saltarse accesos, robar datos o ejecutar su código.", None)]),
+ ("alcance", [("Censys cuenta unos 2 millones de servidores IIS en internet.", "Sénsys cuenta unos dos millones de servidores i i ese en internet."),
+              ("Unos 72.000 muestran un inicio de sesión compatible, aunque eso no confirma que sean vulnerables.", "Unos setenta y dos mil muestran un inicio de sesión compatible, aunque eso no confirma que sean vulnerables.")]),
+ ("quehacer", [("Qué hacer.", "Qué hacer:"), ("Uno: instalen ya la actualización de Windows Server y reinicien.", "Uno: instalen ya la actualización de Uíndous Sérver, y reinicien."),
+               ("Dos: empiecen por los servidores abiertos a internet.", None),
+               ("Comprueben que la actualización se instaló de verdad.", None),
+               ("Y cuatro: si sospechan un ataque, cambien las claves de ASP.NET del servidor.", "Y cuatro: si sospechan un ataque, cambien las claves de Ás pi dot net del servidor.")]),
+ ("cierre", [("Si esta alerta les ha servido, síganos en todas las redes como @byte_shield.", "Si esta alerta les ha servido, síganos en todas las redes como Báit Shild."),
+             ("Escuchen el podcast Capa 8 en YouTube Music, Spotify, Amazon Podcasts y Deezer.", "Escuchen el pódcast capa ocho en Yutub Miúsic, Spotifái, Ámazon Pódcasts y Díser."),
+             ("Y consigan en Amazon los libros de Wilfredo Gallego Penedo: Blindaje digital y Tu vida en el limbo digital.", "Y consigan en Ámazon los libros de Wilfredo Gallego Penedo: Blindaje digital, y Tu vida en el limbo digital.")]),
+]
