@@ -1,0 +1,21 @@
+TÍTULO
+El robo de 300 millones de pesos al SPEI: la Casa de Papel mexicana 🇲🇽💸
+
+DESCRIPCIÓN
+🇲🇽💸 En abril y mayo de 2018, Banxico confirmó cinco ataques en tres semanas contra bancos y casas de bolsa conectados al SPEI, el sistema por el que pasan las transferencias en México. El viernes 27 de abril, día de quincena, hubo transferencias atoradas y nóminas que no llegaron. Los atacantes no vulneraron el SPEI, sino el programa de un proveedor externo que algunas entidades usaban para conectarse a él: dentro fabricaron órdenes de pago falsas, con cuentas de origen inventadas y cuentas de destino reales, que el sistema firmaba como legítimas. El dinero salía de las cuentas de las propias entidades, no de sus clientes, y lo sacaban en efectivo mulas en más de 900 retiros en ventanilla. El botín fue de unos 300 millones de pesos según Banxico, y la prensa lo llamó «la Casa de Papel mexicana». El SPEI nunca cayó: cayó lo de alrededor, un programa sin controles y personas dispuestas a prestar su cuenta. Eso es la Capa 8.
+
+🔔 Síguenos en todas las redes como @byte_shield
+
+🎙️ Escucha el podcast Capa 8
+YouTube Music:
+https://music.youtube.com/playlist?list=PLZ0BaHabQNIo7V40nbRR8WVCN_WmNtbGT
+Spotify:
+https://open.spotify.com/show/01ELXGVS02ZGax6ZGNOaNk
+
+📖 Los libros de Wilfredo Gallego Penedo en Amazon
+Blindaje digital:
+https://www.amazon.es/s?k=Blindaje+digital+Wilfredo+Gallego+Penedo
+Tu vida en el limbo digital:
+https://www.amazon.es/s?k=Tu+vida+en+el+limbo+digital+Wilfredo+Gallego+Penedo
+
+#byte_shield #ciberseguridad #mexico #spei #historiascortas
