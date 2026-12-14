@@ -1,0 +1,5 @@
+🔑 Parchearon el servidor… y los atacantes siguen dentro
+En los ataques a NemesIIS roban las claves de ASP.NET, y según Sophos el parche no las cambia: con una clave robada vuelven a entrar en servidores ya actualizados. GreyNoise ve 2.190 direcciones atacando, algunas con la IA ARTEX.
+✅ Qué hacer: además de actualizar, generen claves de ASP.NET nuevas y cierren todas las sesiones.
+📌 Guarden este vídeo y compártanlo.
+#byte_shield #ciberseguridad #microsoft #aspnet #seguridadinformatica
