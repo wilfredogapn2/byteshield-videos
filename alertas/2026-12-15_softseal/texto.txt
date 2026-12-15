@@ -1,0 +1,5 @@
+✉️ El correo decía «verificado»… y era falso
+Atacantes usaron Microsoft 365 para enviar decenas de millones de correos falsos en nombre de 101 marcas, como GitHub o Cisco. Pasaban los controles SPF, DMARC y ARC y llegaban a la bandeja de entrada. Ya está corregido.
+✅ Qué hacer: no se fíen del «verificado», no pulsen enlaces con prisas y activen la verificación en dos pasos.
+📌 Guarden este vídeo y compártanlo.
+#byte_shield #ciberseguridad #microsoft365 #phishing #seguridadinformatica
