@@ -1,0 +1,25 @@
+# bloques: (id, [(texto en pantalla/subtítulo, texto hablado o None)])
+# Alerta mié 16 dic 2026: VMware vCenter CVE-2026-123903 explotado (administrador en 69 s, clave de firma SAML robada) + ONLYOFFICE
+B = [
+ ("gancho", [("Un administrador nuevo en 69 segundos.", "Un administrador nuevo, en sesenta y nueve segundos."), ("Sin contraseña.", None)]),
+ ("intro", [("Alerta diaria.", None), ("Están atacando VMware vCenter, el programa que gestiona los servidores virtuales de muchísimas empresas.", "Están atacando Vi Em Uér Vi Cénter, el programa que gestiona los servidores virtuales de muchísimas empresas."),
+            ("Guarden este vídeo: al final, qué hacer.", None)]),
+ ("fallo", [("El fallo tiene una gravedad de 9,8 sobre 10.", "El fallo tiene una gravedad de nueve coma ocho sobre diez."),
+            ("Quien llegue a vCenter por la red, entra sin contraseña.", "Quien llegue a Vi Cénter por la red, entra sin contraseña."),
+            ("El 15 de diciembre, CISA lo añadió a su lista de fallos explotados.", "El quince de diciembre, Cisa lo añadió a su lista de fallos explotados.")]),
+ ("ataque", [("Según Hive Pro, un atacante ayudado por IA lo usó cinco días después de publicarse, contra un vCenter en Japón.", "Según Jáiv Pro, un atacante ayudado por inteligencia artificial lo usó cinco días después de publicarse, contra un Vi Cénter en Japón."),
+             ("En menos de un segundo controlaba el directorio de usuarios.", None),
+             ("En 69 segundos creó su propio administrador: «svcmon».", "En sesenta y nueve segundos creó su propio administrador: ese uve ce mon.")]),
+ ("clave", [("Lo peor: se llevó la clave que firma los inicios de sesión.", None),
+            ("Con ella puede fabricar accesos falsos que siguen funcionando aunque se parchee y se cambien las contraseñas.", None)]),
+ ("otro", [("Además, se llevó más de 1.500 entradas del directorio.", "Además, se llevó más de mil quinientas entradas del directorio."),
+           ("Es el segundo fallo de vCenter explotado este año.", "Es el segundo fallo de Vi Cénter explotado este año."),
+           ("Y CISA añadió otro de ONLYOFFICE, también de 9,8, explotado desde octubre.", "Y Cisa añadió otro de Ónli Ófis, también de nueve coma ocho, explotado desde octubre.")]),
+ ("quehacer", [("Qué hacer.", "Qué hacer:"), ("Uno: actualicen vCenter a la versión corregida.", "Uno: actualicen Vi Cénter, a la versión corregida."),
+               ("Dos: busquen administradores que no conozcan, como «svcmon».", "Dos: busquen administradores que no conozcan, como ese uve ce mon."),
+               ("Renueven el certificado que firma los inicios de sesión: el parche solo no basta.", None),
+               ("Y cuatro: no dejen vCenter abierto a internet, y si usan ONLYOFFICE, actualicen a la 12.9.", "Y cuatro: no dejen Vi Cénter, abierto a internet. Y si usan Ónli Ófis, actualicen a la doce punto nueve.")]),
+ ("cierre", [("Si esta alerta les ha servido, síganos en todas las redes como @byte_shield.", "Si esta alerta les ha servido, síganos en todas las redes como Báit Shild."),
+             ("Escuchen el podcast Capa 8 en YouTube Music, Spotify, Amazon Podcasts y Deezer.", "Escuchen el pódcast capa ocho en Yutub Miúsic, Spotifái, Ámazon Pódcasts y Díser."),
+             ("Y consigan en Amazon los libros de Wilfredo Gallego Penedo: Blindaje digital y Tu vida en el limbo digital.", "Y consigan en Ámazon los libros de Wilfredo Gallego Penedo: Blindaje digital, y Tu vida en el limbo digital.")]),
+]

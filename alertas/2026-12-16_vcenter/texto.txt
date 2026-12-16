@@ -1,0 +1,5 @@
+⏱️ Un administrador nuevo en 69 segundos… sin contraseña
+Están atacando VMware vCenter (CVE-2026-123903, 9,8). El atacante crea su propio administrador y se lleva la clave que firma los inicios de sesión: con ella los accesos falsos sobreviven al parche. CISA ya lo marca como explotado.
+✅ Qué hacer: actualicen vCenter, busquen administradores desconocidos y renueven el certificado de firma.
+📌 Guarden este vídeo y compártanlo.
+#byte_shield #ciberseguridad #vmware #vcenter #seguridadinformatica
