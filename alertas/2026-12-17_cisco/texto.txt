@@ -1,0 +1,5 @@
+🔥 Control total del cortafuegos… sin contraseña
+Están atacando los cortafuegos y VPN de Cisco ASA y FTD (CVE-2026-131524, nota 10). Con una petición preparada ejecutan código como root. Cisco lo arregló en septiembre sin aviso propio y supo en noviembre que ya lo explotaban.
+✅ Qué hacer: actualicen a una versión corregida y, si estuvo expuesto, revisen si ya entraron.
+📌 Guarden este vídeo y compártanlo.
+#byte_shield #ciberseguridad #cisco #vpn #seguridadinformatica
