@@ -1,0 +1,5 @@
+🔑 Le roban la clave al servidor… sin contraseña
+Microsoft confirma que ya explotan IIS2Bleed (CVE-2026-145705), un fallo de HTTP.sys en servidores IIS de Windows. Con una petición HTTP/2 leen memoria del servidor y pueden robar la machineKey para ejecutar código.
+✅ Qué hacer: instalen la actualización de diciembre o desactiven HTTP/2 y HTTP/3, y cambien la machineKey.
+📌 Guarden este vídeo y compártanlo.
+#byte_shield #ciberseguridad #microsoft #windowsserver #seguridadinformatica
