@@ -1,0 +1,21 @@
+TÍTULO
+El robo de Target en Navidad: la puerta fue el técnico del aire 🎄💳
+
+DESCRIPCIÓN
+🎄💳 En noviembre de 2013, en plena temporada de compras de Navidad, los atacantes no fueron directamente a por Target, una de las mayores cadenas de tiendas de Estados Unidos: fueron a por Fazio Mechanical, una pequeña empresa de climatización que trabajaba para ella. Según investigaciones periodísticas, con un correo infectado le robaron las credenciales con las que se conectaba a Target, y el 12 de noviembre entraron en su red y avanzaron hasta las cajas registradoras. Allí instalaron un raspador de memoria que copiaba los datos de cada tarjeta en el instante en que estaban sin cifrar. Del 27 de noviembre al 15 de diciembre se llevaron unos 40 millones de tarjetas y datos personales de hasta 70 millones de clientes. Lo peor: Target había instalado meses antes un sistema de detección de FireEye de 1,6 millones de dólares, y las alarmas saltaron varias veces sin que nadie las parara a tiempo. Se enteró el 12 de diciembre por el Departamento de Justicia; el 18 lo destapó el periodista Brian Krebs y el 19 Target lo confirmó. La factura fue de unos 200 millones de dólares y su consejero delegado dimitió meses después. Un proveedor sin protección, una red sin separar y unas alarmas ignoradas: eso es la Capa 8.
+
+🔔 Síguenos en todas las redes como @byte_shield
+
+🎙️ Escucha el podcast Capa 8
+YouTube Music:
+https://music.youtube.com/playlist?list=PLZ0BaHabQNIo7V40nbRR8WVCN_WmNtbGT
+Spotify:
+https://open.spotify.com/show/01ELXGVS02ZGax6ZGNOaNk
+
+📖 Los libros de Wilfredo Gallego Penedo en Amazon
+Blindaje digital:
+https://www.amazon.es/s?k=Blindaje+digital+Wilfredo+Gallego+Penedo
+Tu vida en el limbo digital:
+https://www.amazon.es/s?k=Tu+vida+en+el+limbo+digital+Wilfredo+Gallego+Penedo
+
+#byte_shield #ciberseguridad #navidad #tarjetas #historiascortas
