@@ -1,0 +1,25 @@
+# bloques: (id, [(texto en pantalla/subtítulo, texto hablado o None)])
+# Alerta 21 dic 2026: Keycloak CVE-2026-127227 (9,6), suplantación de cualquier usuario sin contraseña ni 2FA
+B = [
+ ("gancho", [("Les roban la cuenta de administrador", None), ("sin contraseña y sin doble factor.", None)]),
+ ("intro", [("Hay un fallo crítico en Keycloak.", "Hay un fallo crítico en Kíclouk."),
+            ("Es el sistema de código abierto con el que muchas empresas gestionan el inicio de sesión de empleados y clientes,", "Es el sistema de código abierto con el que muchas empresas gestionan el inicio de sesión de empleados y clientes,"),
+            ("por ejemplo, entrando con su cuenta de Google, Microsoft o GitHub.", "por ejemplo, entrando con su cuenta de Gúgel, Máicrosoft, o Guit Jab.")]),
+ ("fallo", [("El fallo tiene una gravedad de 9,6 sobre 10.", "El fallo tiene una gravedad de nueve coma seis sobre diez."),
+            ("Cuando alguien entra con una cuenta externa, Keycloak apunta que el acceso fue correcto, pero no de quién era.", "Cuando alguien entra con una cuenta externa, Kíclouk apunta que el acceso fue correcto, pero no de quién era."),
+            ("Así, el atacante entra con su propia cuenta y consigue que el sistema lo trate como otro usuario, incluido un administrador.", "Así, el atacante entra con su propia cuenta, y consigue que el sistema lo trate como otro usuario, incluido un administrador.")]),
+ ("clave", [("No necesita la contraseña de la víctima, ni su móvil, ni que la víctima haga nada.", None),
+            ("Solo una cuenta en un proveedor externo, algo fácil donde cualquiera puede registrarse.", None)]),
+ ("giro", [("Red Hat publicó el arreglo el 15 de diciembre.", "Red Jat publicó el arreglo el quince de diciembre."),
+           ("Ya hay un exploit público en internet.", "Ya hay un éxploit público en internet."),
+           ("Y equipos de respuesta a incidentes investigan ataques en los que sospechan que este fallo fue la puerta de entrada.", None),
+           ("El CERT de la Unión Europea ya ha emitido un aviso.", "El Sert de la Unión Europea ya ha emitido un aviso.")]),
+ ("quehacer", [("Qué hacer.", "Qué hacer:"),
+               ("Uno: actualicen Keycloak a la versión 26.8.3 o a la versión corregida de Red Hat.", "Uno: actualicen Kíclouk a la versión veintiséis punto ocho punto tres, o a la versión corregida de Red Jat."),
+               ("Dos: revisen qué proveedores de inicio de sesión externos tienen activos y si cualquiera puede registrarse.", "Dos: revisen qué proveedores de inicio de sesión externos tienen activos, y si cualquiera puede registrarse."),
+               ("Si no saben si lo usan, pregunten a su equipo de informática.", "Si no saben si lo usan, pregunten a su equipo de informática."),
+               ("Y por último: revisen los accesos de administradores de los últimos días.", None)]),
+ ("cierre", [("Si esta alerta les ha servido, síganos en todas las redes como @byte_shield.", "Si esta alerta les ha servido, síganos en todas las redes como Báit Shild."),
+             ("Escuchen el podcast Capa 8 en YouTube Music, Spotify, Amazon Podcasts y Deezer.", "Escuchen el pódcast capa ocho en Yutub Miúsic, Spotifái, Ámazon Pódcasts y Díser."),
+             ("Y consigan en Amazon los libros de Wilfredo Gallego Penedo: Blindaje digital y Tu vida en el limbo digital.", "Y consigan en Ámazon los libros de Wilfredo Gallego Penedo: Blindaje digital, y Tu vida en el limbo digital.")]),
+]

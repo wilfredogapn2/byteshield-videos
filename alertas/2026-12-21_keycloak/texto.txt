@@ -1,0 +1,5 @@
+🔑 Les roban la cuenta de administrador… sin contraseña ni 2FA
+Un fallo crítico en Keycloak (CVE-2026-127227, 9,6) permite entrar con una cuenta externa y hacerse pasar por cualquier usuario, incluido el administrador. Ya hay exploit público y se investigan ataques.
+✅ Qué hacer: actualicen a Keycloak 26.8.3 o a la versión corregida de Red Hat y revisen los accesos de administradores.
+📌 Guarden este vídeo y compártanlo.
+#byte_shield #ciberseguridad #keycloak #redhat #seguridadinformatica
