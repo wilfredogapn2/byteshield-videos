@@ -1,0 +1,5 @@
+📱 Actualicen su iPhone hoy: Apple corrige un día cero
+iOS 27.3.1 corrige un fallo en las copias de seguridad del iPhone (CVE-2026-145459) que, según Apple, pudo usarse en un ataque «extremadamente sofisticado» contra personas concretas. Lo descubrieron OpenAI y Citizen Lab.
+✅ Qué hacer: Ajustes › General › Actualización de software, instalen iOS 27.3.1 y actualicen también iPad y Mac.
+📌 Guarden este vídeo y compártanlo.
+#byte_shield #ciberseguridad #iphone #apple #ios
