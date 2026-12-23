@@ -1,0 +1,5 @@
+🍪 Les roban Microsoft 365… aunque tengan doble factor
+«Demon Cookies» es un nuevo kit de phishing: llega como una firma falsa de Adobe Sign y les lleva a un inicio de sesión falso de Microsoft 365. Aunque aprueben el doble factor, el atacante se queda con la sesión. Tiene paneles hasta en España.
+✅ Qué hacer: no abran firmas que no esperaban, miren la dirección web y usen passkeys.
+📌 Guarden este vídeo y compártanlo.
+#byte_shield #ciberseguridad #microsoft365 #phishing #seguridadinformatica
