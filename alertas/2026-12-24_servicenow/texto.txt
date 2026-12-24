@@ -1,0 +1,5 @@
+⚠️ Atacan ServiceNow sin contraseña: día cero en su plataforma de IA
+Un fallo crítico (9,3) permite romper el «sandbox» y ejecutar código en el servidor sin usuario ni contraseña. Lo atacaron antes del parche y CISA da hasta el 25 de diciembre.
+✅ Qué hacer: si lo tienen en sus servidores, actualicen hoy; en la nube, comprueben el parche y revisen registros y cuentas de admin.
+📌 Guarden este vídeo y compártanlo.
+#byte_shield #ciberseguridad #ServiceNow #ZeroDay #CISA
