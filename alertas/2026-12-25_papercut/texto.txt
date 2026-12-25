@@ -1,0 +1,5 @@
+⚠️ Atacan PaperCut con IA y no hay parche hasta el 28 de diciembre
+PaperCut, el programa que controla las impresoras de empresas, colegios y universidades, avisa de días cero atacados en servidores NG/MF conectados a internet, con ataques en varios pasos hechos con IA.
+✅ Qué hacer: quítenles hoy el acceso desde internet, revisen admins y plugins desconocidos y actualicen el 28.
+📌 Guarden este vídeo y compártanlo.
+#byte_shield #ciberseguridad #PaperCut #ZeroDay #IA

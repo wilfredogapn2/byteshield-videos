@@ -1,0 +1,26 @@
+# bloques: (id, [(texto en pantalla/subtítulo, texto hablado o None)])
+# Alerta 25 dic 2026: PaperCut NG/MF, días cero sin parche atacados con IA (The Hacker News, 24 dic)
+B = [
+ ("gancho", [("Atacan PaperCut,", "Atacan Péiper Cat,"), ("y todavía no hay parche.", None)]),
+ ("intro", [("PaperCut es el programa con el que muchas empresas, colegios y universidades controlan sus impresoras.", "Péiper Cat es el programa con el que muchas empresas, colegios y universidades controlan sus impresoras."),
+            ("La compañía avisa de que están atacando varios fallos de día cero en sus servidores NG y MF conectados a internet.", "La compañía avisa de que están atacando varios fallos de día cero en sus servidores ene ge y eme efe conectados a internet."),
+            ("Y el parche no llega hasta el 28 de diciembre.", "Y el parche no llega hasta el veintiocho de diciembre.")]),
+ ("ia", [("Lo más inquietante: son ataques en varios pasos generados con inteligencia artificial.", None),
+         ("Los detectó el laboratorio de seguridad de Anthropic, que usó su IA, Claude, para reproducirlos.", "Los detectó el laboratorio de seguridad de Ánthropic, que usó su inteligencia artificial, Clód, para reproducirlos."),
+         ("Y PaperCut cree que eligieron estas fechas porque en vacaciones hay menos gente vigilando.", "Y Péiper Cat cree que eligieron estas fechas porque en vacaciones hay menos gente vigilando.")]),
+ ("carrera", [("Además, los atacantes usan IA para convertir cada parche en un ataque en solo 24 a 48 horas.", "Además, los atacantes usan inteligencia artificial para convertir cada parche en un ataque en solo veinticuatro a cuarenta y ocho horas."),
+              ("Y no es la primera vez: en septiembre, cientos de agentes de IA tomaron al menos 440 servidores de PaperCut en 48 países.", "Y no es la primera vez: en septiembre, cientos de agentes de inteligencia artificial tomaron al menos cuatrocientos cuarenta servidores de Péiper Cat en cuarenta y ocho países.")]),
+ ("senales", [("Señales de que ya les han entrado:", None),
+              ("cuentas de administrador que nadie conoce,", None),
+              ("plugins que no instalaron,", "plúguins que no instalaron,"),
+              ("registros del servidor borrados o recortados,", None),
+              ("y conexiones a direcciones desconocidas.", None)]),
+ ("quehacer", [("Qué hacer.", "Qué hacer:"),
+               ("Uno: si tienen PaperCut NG o MF, quítenle hoy el acceso desde internet.", "Uno: si tienen Péiper Cat ene ge o eme efe, quítenle hoy el acceso desde internet."),
+               ("Dos: revisen esas señales de intrusión.", None),
+               ("Y por último: el 28 de diciembre, actualicen enseguida a la 26.0.8 o la 25.0.15.", "Y por último: el veintiocho de diciembre, actualicen enseguida a la veintiséis punto cero punto ocho, o a la veinticinco punto cero punto quince."),
+               ("Guarden este vídeo y compártanlo con su equipo de informática.", None)]),
+ ("cierre", [("Si esta alerta les ha servido, síganos en todas las redes como @byte_shield.", "Si esta alerta les ha servido, síganos en todas las redes como Báit Shild."),
+             ("Escuchen el podcast Capa 8 en YouTube Music, Spotify, Amazon Podcasts y Deezer.", "Escuchen el pódcast capa ocho en Yutub Miúsic, Spotifái, Ámazon Pódcasts y Díser."),
+             ("Y consigan en Amazon los libros de Wilfredo Gallego Penedo: Blindaje digital y Tu vida en el limbo digital.", "Y consigan en Ámazon los libros de Wilfredo Gallego Penedo: Blindaje digital, y Tu vida en el limbo digital.")]),
+]
