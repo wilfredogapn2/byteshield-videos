@@ -1,0 +1,5 @@
+⚠️ Su iPhone abre archivos solo, aunque AirDrop esté en «Solo contactos»
+Investigadores enseñaron cómo un portátil cercano se hace pasar por su propio iPhone y le cuela un PDF que toma el control. Apple arregló parte en iOS 27.3.1, pero queda un segundo camino abierto.
+✅ Qué hacer: actualicen a 27.3.1, pongan AirDrop en «Recepción desactivada» en sitios con gente y rechacen envíos que no esperaban.
+📌 Guarden este vídeo y compártanlo.
+#byte_shield #ciberseguridad #iPhone #AirDrop #Apple

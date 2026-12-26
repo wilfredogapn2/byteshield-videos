@@ -1,0 +1,27 @@
+# bloques: (id, [(texto en pantalla/subtítulo, texto hablado o None)])
+# A fondo sáb 26 dic 2026: ataque de AirDrop sin tocar nada en iPhone aunque esté en «Solo contactos» (Calif, 24 dic; CVE-2026-114015)
+B = [
+ ("gancho", [("Su iPhone puede abrir un archivo sin que lo toquen,", "Su ái fon puede abrir un archivo sin que lo toquen,"), ("aunque tengan AirDrop en «Solo contactos».", "aunque tengan Er Drop en solo contactos.")]),
+ ("intro", [("En Nochebuena, la empresa de seguridad Calif enseñó cómo un portátil cercano tomaba el control de un iPhone 18 Pro con iOS 27.3.", "En Nochebuena, la empresa de seguridad Cálif enseñó cómo un portátil cercano tomaba el control de un ái fon dieciocho Pro con ái o ese veintisiete punto tres."),
+            ("Sin que el dueño aceptara nada ni tocara la pantalla.", None),
+            ("Es una demostración de laboratorio: nadie ha visto todavía este ataque contra personas reales.", None)]),
+ ("truco", [("El truco está en cómo AirDrop decide en quién confía.", "El truco está en cómo Er Drop decide en quién confía."),
+            ("Un fallo al comprobar los certificados hacía que el portátil del atacante pasara por uno de los dispositivos del propio dueño.", None),
+            ("Y si el envío parece venir de su propio iPhone, AirDrop lo acepta sin preguntar.", "Y si el envío parece venir de su propio ái fon, Er Drop lo acepta sin preguntar.")]),
+ ("cadena", [("A partir de ahí, la cadena tiene cinco pasos.", None),
+             ("Primero, el portátil se gana la confianza.", None),
+             ("Después, el iPhone acepta un PDF disfrazado de felicitación de Navidad.", "Después, el ái fon acepta un pe de efe disfrazado de felicitación de Navidad."),
+             ("Y en los pasos tres, cuatro y cinco, ese PDF ataca el visor, escapa de su caja y llega al corazón del sistema.", "Y en los pasos tres, cuatro y cinco, ese pe de efe ataca el visor, escapa de su caja y llega al corazón del sistema.")]),
+ ("parche", [("Apple arregló el fallo de los certificados el 21 de diciembre, en iOS 27.3.1.", "Ápel arregló el fallo de los certificados el veintiuno de diciembre, en ái o ese veintisiete punto tres punto uno."),
+             ("Pero Calif enseñó un segundo camino que esa actualización no frena:", "Pero Cálif enseñó un segundo camino que esa actualización no frena:"),
+             ("si un atacante ya entró en uno de sus dispositivos, puede robar su identidad de AirDrop y usarla contra los demás de la misma cuenta de Apple.", "si un atacante ya entró en uno de sus dispositivos, puede robar su identidad de Er Drop y usarla contra los demás de la misma cuenta de Ápel."),
+             ("Y avisa de otro fallo, todavía sin arreglar, que permite a un desconocido cercano conseguir esos datos.", None)]),
+ ("quehacer", [("Qué hacer.", "Qué hacer:"),
+               ("Uno: actualicen hoy su iPhone, iPad, Mac y Apple Watch a la versión 27.3.1.", "Uno: actualicen hoy su ái fon, ái pad, Mac y Ápel Uoch a la versión veintisiete punto tres punto uno."),
+               ("Dos: en sitios con mucha gente, pongan AirDrop en «Recepción desactivada»: «Solo contactos» no les protege de esto.", "Dos: en sitios con mucha gente, pongan Er Drop en recepción desactivada: solo contactos no les protege de esto."),
+               ("Y por último: rechacen cualquier AirDrop que no esperaban, aunque parezca venir de su propio iPhone.", "Y por último: rechacen cualquier Er Drop que no esperaban, aunque parezca venir de su propio ái fon."),
+               ("Guarden este vídeo y compártanlo con quien tenga iPhone.", "Guarden este vídeo y compártanlo con quien tenga ái fon.")]),
+ ("cierre", [("Si esta alerta les ha servido, síganos en todas las redes como @byte_shield.", "Si esta alerta les ha servido, síganos en todas las redes como Báit Shild."),
+             ("Escuchen el podcast Capa 8 en YouTube Music, Spotify, Amazon Podcasts y Deezer.", "Escuchen el pódcast capa ocho en Yutub Miúsic, Spotifái, Ámazon Pódcasts y Díser."),
+             ("Y consigan en Amazon los libros de Wilfredo Gallego Penedo: Blindaje digital y Tu vida en el limbo digital.", "Y consigan en Ámazon los libros de Wilfredo Gallego Penedo: Blindaje digital, y Tu vida en el limbo digital.")]),
+]
