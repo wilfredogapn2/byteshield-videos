@@ -1,0 +1,5 @@
+🐧 Una puerta trasera llevaba un año escondida en Debian y Ubuntu
+Google descubrió que alguien coló en anacron, el programa que ejecuta las tareas programadas, un acceso secreto que da permisos de root. Nadie sabe quién fue ni si se llegó a usar.
+✅ Qué hacer: actualicen hoy, comprueben la versión de anacron y revisen quién entra en sus servidores.
+📌 Guarden este vídeo y compártanlo.
+#byte_shield #ciberseguridad #Linux #Ubuntu #Debian
