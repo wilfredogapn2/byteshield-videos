@@ -35,27 +35,39 @@ const transStyle = (tipo: string, p: number): React.CSSProperties => {
   return {};
 };
 
+// Plano de Blender a pantalla completa entre dos fotogramas del vídeo, estirado a la duración [a, e)
+const Plano: React.FC<{src: string; a: number; e: number; desde: number; hasta: number; fundeIn?: boolean; fundeOut?: boolean; blur?: number; dy?: number}> = ({src, a, e, desde, hasta, fundeIn = true, fundeOut = true, blur = 0, dy = 0}) => {
+  const f = useCurrentFrame();
+  if (f < a - 1 || f > e + 1) return null;
+  const op = interpolate(f, [a, a + 12, e - 12, e], [fundeIn ? 0 : 1, 1, 1, fundeOut ? 0 : 1], cl);
+  const zoom = interpolate(f, [a, e], [1.0, 1.06]);
+  return (
+    <Sequence from={a} durationInFrames={e - a} layout="none">
+      <AbsoluteFill style={{opacity: op, transform: `translateY(${dy}px) scale(${zoom})`, filter: blur ? `blur(${blur}px)` : undefined}}>
+        <OffthreadVideo src={staticFile(src)} muted startFrom={Math.round(desde * FPS)} playbackRate={((hasta - desde) * FPS) / (e - a)} style={{width: '100%', height: '100%', objectFit: 'cover'}} />
+      </AbsoluteFill>
+    </Sequence>
+  );
+};
+
 const Fondo: React.FC = () => {
   const f = useCurrentFrame();
+  const B = (id: string) => BLOQUES.find((b) => b.id === id)!;
+  const ini = (id: string) => Math.round(B(id).start * FPS);
+  const fin = (id: string) => Math.round(B(id).end * FPS);
+  // momento en que «toma el servidor» dentro de «cómo»: el rack se pone rojo ahí
+  const como = B('como');
+  let tTomo = ini('como');
+  for (const fr of como.sentences) for (const w of fr.words) if (w.w.toLowerCase().startsWith('tomó')) tTomo = Math.round(w.s * FPS) - 6;
+  const con3D = (f >= ini('robado') - 24 && f <= ini('xenmobile') + 24) || f >= ini('quehacer') - 24;
   return (
-    <AbsoluteFill>
-      <Atmosfera3D />
-      {BLOQUES.map((b, k) => {
-        const id = STOCK[b.id];
-        if (!id) return null;
-        const a = Math.round(b.start * FPS) - 8, e = Math.round(b.end * FPS) + 8;
-        if (f < a - 2 || f > e + 2) return null;
-        const op = interpolate(f, [a, a + 12, e - 12, e], [0, 1, 1, 0], cl) * 0.34;
-        const zoom = interpolate(f, [a, e], [1.08, 1.0]);
-        return (
-          <Sequence key={k} from={a} durationInFrames={e - a} layout="none">
-            <AbsoluteFill style={{opacity: op, transform: `scale(${zoom})`}}>
-              <OffthreadVideo src={staticFile(`clips/${id}.mp4`)} muted style={{width: '100%', height: '100%', objectFit: 'cover', filter: 'saturate(0.7) contrast(1.05)'}} />
-            </AbsoluteFill>
-          </Sequence>
-        );
-      })}
-      <AbsoluteFill style={{background: 'linear-gradient(180deg, rgba(8,7,12,0.45) 0%, rgba(8,7,12,0.0) 30%, rgba(8,7,12,0.35) 72%, rgba(8,7,12,0.8) 100%)'}} />
+    <AbsoluteFill style={{background: '#05070c'}}>
+      {con3D && <Atmosfera3D />}
+      <Plano src="intro.mp4" a={ini('intro') - 8} e={fin('intro') + 10} desde={0} hasta={5.9} />
+      <Plano src="rack.mp4" a={ini('como') - 8} e={tTomo} desde={0} hasta={3.2} fundeOut={false} blur={7} />
+      <Plano src="rack.mp4" a={tTomo} e={fin('como') + 10} desde={3.2} hasta={4.4} fundeIn={false} blur={7} />
+      <Plano src="rack.mp4" a={ini('xenmobile') - 8} e={fin('xenmobile') + 10} desde={4.4} hasta={5.9} dy={820} />
+      <AbsoluteFill style={{background: 'linear-gradient(180deg, rgba(5,7,12,0.55) 0%, rgba(5,7,12,0.15) 35%, rgba(5,7,12,0.35) 70%, rgba(5,7,12,0.8) 100%)'}} />
     </AbsoluteFill>
   );
 };

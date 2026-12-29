@@ -90,7 +90,6 @@ export const E_intro: React.FC = () => {
   const tLlevo = fp(b, 'llevó') - 6;
   const rojo = inn(f, tLlevo, U);
   const col = rojo > 0.5 ? RO : CI;
-  const devs = [{I: Smartphone, x: 150, en: tMov}, {I: Laptop, x: 400, en: tPort}, {I: Tablet, x: 660, en: tPort + ST}, {I: Smartphone, x: 900, en: tMov + ST}];
   const fuga = interpolate(f, [tLlevo, tLlevo + 30], [0, 1], {...cl, easing: E_MV});
   return (
     <AbsoluteFill style={{fontFamily: FUENTE}}>
@@ -103,28 +102,14 @@ export const E_intro: React.FC = () => {
           </Panel>
         </Sube>
       </div>
-      {/* esquema: la nube gestiona los dispositivos */}
-      <div style={{position: 'absolute', top: 560, left: 0, width: 1080, height: 600, opacity: inn(f, tServ)}}>
-        <svg width={1080} height={600} style={{position: 'absolute', left: 0, top: 0}}>
-          {devs.map((d, k) => {
-            const p = interpolate(f, [d.en, d.en + 14], [0, 1], {...cl, easing: E_IN});
-            return <line key={k} x1={540} y1={150} x2={d.x} y2={430} stroke={col} strokeWidth={4} strokeDasharray="10 10" strokeDashoffset={-f * 1.5} opacity={p * 0.9} pathLength={1} />;
-          })}
-        </svg>
-        <div style={{position: 'absolute', left: 390, top: 30, filter: `drop-shadow(0 0 30px ${col})`}}><NubeSvg color={col} /></div>
-        {devs.map((d, k) => {
-          const p = usePopLocal(f, d.en);
-          return (
-            <div key={k} style={{position: 'absolute', left: d.x - 70, top: 400, width: 140, height: 140, borderRadius: 32, background: PANEL, border: `3px solid ${col}`, display: 'flex', alignItems: 'center', justifyContent: 'center', transform: `scale(${p})`}}><d.I size={74} color={BL} /></div>
-          );
-        })}
-        {/* los datos salen de la nube hacia el atacante */}
-        {[0, 1, 2, 3, 4].map((k) => {
-          const q = interpolate(f, [tLlevo + k * 5, tLlevo + 26 + k * 5], [0, 1], cl);
-          if (q <= 0 || q >= 1) return null;
-          return <div key={k} style={{position: 'absolute', left: 560 + q * 380, top: 90 - q * 60, width: 26, height: 26, borderRadius: 6, background: RO, boxShadow: `0 0 18px ${RO}`}} />;
-        })}
-        <div style={{position: 'absolute', right: 40, top: -10, opacity: fuga}}><Chip color="#fff" bg={RO}><TriangleAlert size={34} color="#fff" />datos de clientes</Chip></div>
+      {/* lo que gestiona: chips que aparecen al nombrarlos (los móviles reales están en el plano de Blender) */}
+      <div style={{position: 'absolute', top: 470, left: 70, right: 70, display: 'flex', gap: 14, flexWrap: 'wrap'}}>
+        {[{I: Smartphone, t: 'móviles', en: tMov}, {I: Laptop, t: 'portátiles', en: tPort}, {I: Users, t: 'empleados', en: fp(b, 'empleados') - 6}].map((d, k) => (
+          <div key={k} style={{opacity: inn(f, d.en), transform: `translateY(${(1 - inn(f, d.en)) * 26}px)`}}><Chip color={col === RO ? '#fff' : BL} bg={col === RO ? 'rgba(255,59,48,0.85)' : 'rgba(20,40,64,0.9)'}><d.I size={36} color={col === RO ? '#fff' : CI} />{d.t}</Chip></div>
+        ))}
+      </div>
+      <div style={{position: 'absolute', top: 580, left: 70, opacity: fuga, transform: `scale(${0.9 + fuga * 0.1})`, transformOrigin: 'left center'}}>
+        <Chip color="#fff" bg={RO} style={{fontSize: 44, padding: '14px 28px', boxShadow: `0 0 40px ${RO}`}}><TriangleAlert size={44} color="#fff" />se llevó datos de clientes</Chip>
       </div>
       <Sfx en={tEnd} src="whoosh" vol={0.2} />
       <Sfx en={tMov} src="pop" vol={0.2} />
@@ -223,7 +208,7 @@ export const E_robado: React.FC = () => {
       <div style={{position: 'absolute', top: 170, left: 0, right: 0, textAlign: 'center'}}>
         <Sube en={t0}><span style={{fontSize: 70, fontWeight: 900, color: BL, textShadow: '0 6px 30px #000'}}>¿Qué se llevó?</span></Sube>
       </div>
-      <div style={{position: 'absolute', top: 770, left: 60, right: 60, display: 'flex', flexDirection: 'column', gap: 18}}>
+      <div style={{position: 'absolute', top: 820, left: 60, right: 60, display: 'flex', flexDirection: 'column', gap: 14}}>
         <div style={{display: 'flex', gap: 14, justifyContent: 'space-between'}}>
           {datos.map((d, k) => (
             <div key={k} style={{flex: 1, opacity: inn(f, d.en), transform: `translateY(${(1 - inn(f, d.en)) * 30}px)`}}>
@@ -319,14 +304,14 @@ export const E_quehacer: React.FC = () => {
   return (
     <AbsoluteFill style={{fontFamily: FUENTE}}>
       <div style={{position: 'absolute', top: 165, left: 70}}><Sube en={t0}><span style={{fontSize: 84, fontWeight: 900, color: BL}}>Qué <span style={{color: VE}}>hacer</span></span></Sube></div>
-      <div style={{position: 'absolute', top: 300, left: 60, right: 60, display: 'flex', flexDirection: 'column', gap: 16}}>
+      <div style={{position: 'absolute', top: 410, left: 60, right: 60, display: 'flex', flexDirection: 'column', gap: 12}}>
         {pasos.map((p, k) => {
           const hecho = k + 1 < pasos.length ? f >= pasos[k + 1].en : f >= tG;
           const activo = f >= p.en && !hecho;
           return (
             <Sube key={k} en={p.en}>
-              <Panel borde={activo ? VE : LINEA} style={{padding: '20px 24px', display: 'flex', alignItems: 'center', gap: 20, opacity: hecho ? 0.72 : 1}}>
-                <div style={{width: 92, height: 92, borderRadius: 22, flexShrink: 0, background: hecho ? VE : 'rgba(61,220,132,0.14)', display: 'flex', alignItems: 'center', justifyContent: 'center'}}>
+              <Panel borde={activo ? VE : LINEA} style={{padding: '14px 22px', display: 'flex', alignItems: 'center', gap: 18, opacity: hecho ? 0.72 : 1}}>
+                <div style={{width: 80, height: 80, borderRadius: 20, flexShrink: 0, background: hecho ? VE : 'rgba(61,220,132,0.14)', display: 'flex', alignItems: 'center', justifyContent: 'center'}}>
                   {hecho ? <Check size={58} color="#07140c" strokeWidth={3.5} /> : <p.I size={54} color={VE} />}
                 </div>
                 <div>

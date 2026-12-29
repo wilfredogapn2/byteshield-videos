@@ -39,7 +39,8 @@ M_v = [mat(f'v{k}', (0, 0, 0), emis=c, fuerza=6) for k, c in enumerate(cols)]
 for k in range(140):
     caja(f'ventana{k}', (random.uniform(-6, 6), 4.5 + random.uniform(0, 3), random.uniform(0.3, 3.5)), (0.12, 0.02, 0.18), M_v[k % 3])
 # cinco móviles en abanico sobre la mesa
-scr = tex_mat('pant', f'{BASE}/pantalla/p0001.png', 2.2)
+MODO = os.environ.get('MODO', 'gancho')
+scr = tex_mat('pant', f'{BASE}/' + ('pantalla_intro' if MODO == 'intro' else 'pantalla') + '/p0001.png', 2.2)
 M_cuerpo = mat('cuerpo', (0.02, 0.02, 0.025), 0.25, 0.7)
 moviles = []
 for k in range(5):
@@ -54,14 +55,18 @@ bpy.ops.mesh.primitive_cylinder_add(radius=0.045, depth=0.1, location=(-1.0, 0.3
 bpy.ops.object.light_add(type='AREA', location=(0, -0.3, 2.3)); l = bpy.context.object; l.data.energy = 30; l.data.color = (1, 0.85, 0.7); l.data.size = 1.0
 bpy.ops.object.light_add(type='AREA', location=(-1.5, -1.5, 1.6)); l = bpy.context.object; l.data.energy = 12; l.data.color = (0.5, 0.7, 1); l.data.size = 1.5
 bpy.ops.object.light_add(type='POINT', location=(0, -0.1, 1.7)); lr = bpy.context.object; lr.data.color = (1, 0.08, 0.06)
-lr.data.energy = 0; lr.data.keyframe_insert('energy', frame=116); lr.data.energy = 22; lr.data.keyframe_insert('energy', frame=126)
+lr.data.energy = 0; lr.data.keyframe_insert('energy', frame=116)
+if MODO != 'intro': lr.data.energy = 22; lr.data.keyframe_insert('energy', frame=126)
 # cámara: desliza a ras de mesa por la fila de móviles y sube un poco al final
 cd = bpy.data.cameras.new('c'); cd.lens = 30; cd.sensor_fit = 'VERTICAL'; cd.dof.use_dof = True; cd.dof.aperture_fstop = 2.2
 foco = bpy.data.objects.new('foco', None); sc.collection.objects.link(foco)
 cd.dof.focus_object = foco
 cam = bpy.data.objects.new('cam', cd); sc.collection.objects.link(cam); sc.camera = cam
 def apunta(o, t): o.rotation_euler = (mathutils.Vector(t) - o.location).to_track_quat('-Z', 'Y').to_euler()
-for fr, loc, mira in [(1, (-0.7, -0.5, 0.95), (-0.3, 0.05, 0.78)), (90, (-0.15, -0.62, 1.05), (0.05, 0.05, 0.78)), (180, (0.05, -0.95, 1.62), (0.0, 0.08, 0.78))]:
+CAM = [(1, (-0.7, -0.5, 0.95), (-0.3, 0.05, 0.78)), (90, (-0.15, -0.62, 1.05), (0.05, 0.05, 0.78)), (180, (0.05, -0.95, 1.62), (0.0, 0.08, 0.78))]
+if MODO == 'intro':  # cenital que gira despacio sobre la fila de móviles, todo en verde
+    CAM = [(1, (0.55, -0.35, 1.75), (0.0, 0.05, 0.78)), (90, (0.0, -0.45, 1.85), (0.0, 0.05, 0.78)), (180, (-0.55, -0.3, 1.75), (0.0, 0.05, 0.78))]
+for fr, loc, mira in CAM:
     cam.location = loc; apunta(cam, mira); cam.keyframe_insert('location', frame=fr); cam.keyframe_insert('rotation_euler', frame=fr)
     foco.location = mira; foco.keyframe_insert('location', frame=fr)
 os.makedirs(out, exist_ok=True); sc.render.image_settings.file_format = 'PNG'
