@@ -1,0 +1,5 @@
+☁️ Roban claves y certificados de los móviles de empresa desde la nube de Citrix
+Un atacante entró en Citrix Endpoint Management por un fallo de gravedad 9,8 avisado desde noviembre y se llevó correos, teléfonos, ubicaciones y las claves guardadas. El mismo fallo ataca XenMobile Server.
+✅ Qué hacer: cambien todas las claves, tokens y certificados, revisen accesos desde el 24 dic y parcheen XenMobile hoy.
+📌 Guarden este vídeo y compártanlo.
+#byte_shield #ciberseguridad #Citrix #empresas #hackeo
