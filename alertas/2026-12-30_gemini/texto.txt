@@ -1,0 +1,5 @@
+🤖 Roban el código de la IA de Google en plena Nochebuena
+Un atacante usó la credencial de un empleado para entrar en un entorno de pruebas de Google y copiar código de Gemini 4 Hydrogen y Carbon, su modelo más fuerte en ciberseguridad. Google dice que no hay datos de usuarios afectados.
+✅ Qué hacer: cuidado con correos falsos de «Google»; empresas, doble factor o llaves de acceso para todos.
+📌 Guarden este vídeo y compártanlo.
+#byte_shield #ciberseguridad #Google #Gemini #IA

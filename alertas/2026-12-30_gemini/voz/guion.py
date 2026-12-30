@@ -1,0 +1,27 @@
+# bloques: (id, [(texto en pantalla/subtítulo, texto hablado o None)])
+# Alerta 30 dic 2026: roban código de Gemini 4 Hydrogen y Carbon (BleepingComputer, The Hacker News y SecurityWeek, 29 dic)
+B = [
+ ("gancho", [("En Nochebuena, alguien robó el código de la inteligencia artificial de Google.", "En Nochebuena, alguien robó el código de la inteligencia artificial de Gúgel.")]),
+ ("intro", [("Google ha confirmado que un atacante se llevó copias del código de dos de sus modelos de IA:", "Gúgel ha confirmado que un atacante se llevó copias del código de dos de sus modelos de inteligencia artificial:"),
+            ("Gemini 4 Hydrogen y Gemini 4 Carbon.", "Yémini cuatro Jáidroyen y Yémini cuatro Cárbon."),
+            ("Son modelos que ya están al alcance de todo el mundo.", None),
+            ("Y lo ha comunicado en un aviso oficial al regulador de la bolsa de Estados Unidos.", None)]),
+ ("como", [("Pasó el 24 y el 25 de diciembre.", "Pasó el veinticuatro y el veinticinco de diciembre."),
+           ("El atacante entró en un entorno de pruebas en la nube, separado del resto, donde Google tiene modelos Gemini.", "El atacante entró en un entorno de pruebas en la nube, separado del resto, donde Gúgel tiene modelos Yémini."),
+           ("La puerta fue un fallo relacionado con la credencial de un empleado.", None),
+           ("Google no ha explicado cuál.", "Gúgel no ha explicado cuál.")]),
+ ("carbon", [("¿Por qué preocupa? Carbon es el modelo de Google que mejor encuentra, explota y corrige fallos de seguridad.", "¿Por qué preocupa? Cárbon es el modelo de Gúgel que mejor encuentra, explota y corrige fallos de seguridad."),
+             ("Y Google no ha dicho cuánto código se llevaron, ni si incluye el modelo entero.", "Y Gúgel no ha dicho cuánto código se llevaron, ni si incluye el modelo entero.")]),
+ ("calma", [("Lo que dice Google: nadie ha alterado los modelos, no hubo nadie de dentro,", "Lo que dice Gúgel: nadie ha alterado los modelos, no hubo nadie de dentro,"),
+            ("y no tocaron datos de clientes, de usuarios ni de entrenamiento.", None),
+            ("Tampoco ve acceso a otros modelos, ni a los que aún no han salido.", None),
+            ("Ya ha bloqueado al atacante y trabaja con la policía para identificarlo.", None)]),
+ ("quehacer", [("Qué hacer.", "Qué hacer:"),
+               ("Uno: si usan Gemini, Google dice que sus datos no se vieron afectados.", "Uno: si usan Yémini, Gúgel dice que sus datos no se vieron afectados."),
+               ("Dos: cuidado con correos falsos de Google que pidan cambiar la contraseña. No pulsen el enlace: entren ustedes a su cuenta.", "Dos: cuidado con correos falsos de Gúgel que pidan cambiar la contraseña. No pulsen el enlace: entren ustedes a su cuenta."),
+               ("Y tres, si tienen empresa: aquí bastó una credencial. Doble factor o llaves de acceso para todos, y los entornos de pruebas tan protegidos como los reales.", "Y tres, si tienen empresa: aquí bastó una credencial. Doble factor o llaves de acceso para todos, y los entornos de pruebas tan protegidos como los reales."),
+               ("Guarden este vídeo y compártanlo.", None)]),
+ ("cierre", [("Si esta alerta les ha servido, síganos en todas las redes como @byte_shield.", "Si esta alerta les ha servido, síganos en todas las redes como Báit Shild."),
+             ("Escuchen el podcast Capa 8 en YouTube Music, Spotify, Amazon Podcasts y Deezer.", "Escuchen el pódcast capa ocho en Yutub Miúsic, Spotifái, Ámazon Pódcasts y Díser."),
+             ("Y consigan en Amazon los libros de Wilfredo Gallego Penedo: Blindaje digital y Tu vida en el limbo digital.", "Y consigan en Ámazon los libros de Wilfredo Gallego Penedo: Blindaje digital, y Tu vida en el limbo digital.")]),
+]
