@@ -1,0 +1,26 @@
+# bloques: (id, [(texto en pantalla/subtítulo, texto hablado o None)])
+# Alerta 31 dic 2026: ladrón P7 en miles de iPhones con solo visitar una web (The Hacker News, 30-31 dic)
+B = [
+ ("gancho", [("Miles de iPhones infectados. Y bastó con abrir una web.", "Miles de ái fons infectados. Y bastó con abrir una web.")]),
+ ("intro", [("Se llama P7 y es un ladrón de datos para iPhone.", "Se llama pe siete, y es un ladrón de datos para ái fon."),
+            ("Ya está en miles de iPhones de más de 90 países, entre ellos México, Francia y Alemania.", "Ya está en miles de ái fons de más de noventa países, entre ellos México, Francia y Alemania."),
+            ("Lo ha descubierto la empresa de seguridad iVerify.", "Lo ha descubierto la empresa de seguridad ái Vérifai.")]),
+ ("como", [("¿Cómo entra? Con webs falsas de vídeos: mini series y libros.", None),
+           ("Llegan por anuncios y por webs de noticias muy visitadas.", None),
+           ("El 22 de diciembre había al menos 107 webs cargando el ataque.", "El veintidós de diciembre había al menos ciento siete webs cargando el ataque."),
+           ("Y no hace falta tocar nada: basta con entrar, si el iPhone no está al día.", "Y no hace falta tocar nada: basta con entrar, si el ái fon no está al día.")]),
+ ("roba", [("¿Qué se lleva? El llavero de iCloud, donde se guardan sus contraseñas.", "¿Qué se lleva? El llavero de ái Claud, donde se guardan sus contraseñas."),
+           ("Los datos de 62 apps de criptomonedas, sus notas,", "Los datos de sesenta y dos apps de criptomonedas, sus notas,"),
+           ("y las fotos de WhatsApp, Telegram y WeChat.", "y las fotos de Uátsap, Télegram y Uíchat.")]),
+ ("logos", [("Y lo más curioso: esconde las direcciones de sus servidores dentro de logos de Nike, Facebook y Telegram.", "Y lo más curioso: esconde las direcciones de sus servidores dentro de logos de Náik, Féisbuk y Télegram."),
+            ("A simple vista es solo una imagen. Pero en sus píxeles está el camino para enviar sus datos.", None),
+            ("Y hay otro ladrón para iPhones antiguos, con iOS 13 a 17.", "Y hay otro ladrón para ái fons antiguos, con ái o ese trece a diecisiete.")]),
+ ("quehacer", [("Qué hacer.", "Qué hacer:"),
+               ("Uno: actualicen ya. iOS 27.3.1, o la 18.7.13 si su iPhone no admite la 27.", "Uno: actualicen ya. ái o ese veintisiete punto tres punto uno, o la dieciocho punto siete punto, trece, si su ái fon no admite la veintisiete."),
+               ("Dos: si su iPhone es tan antiguo que ya no recibe actualizaciones, no lo usen para el banco ni para criptomonedas.", "Dos: si su ái fon es tan antiguo que ya no recibe actualizaciones, no lo usen para el banco ni para criptomonedas."),
+               ("Y tres: desconfíen de webs de series y libros gratis que llegan por anuncios.", None),
+               ("Guarden este vídeo y compártanlo.", None)]),
+ ("cierre", [("Si esta alerta les ha servido, síganos en todas las redes como @byte_shield.", "Si esta alerta les ha servido, síganos en todas las redes como Báit Shild."),
+             ("Escuchen el podcast Capa 8 en YouTube Music, Spotify, Amazon Podcasts y Deezer.", "Escuchen el pódcast capa ocho en Yutub Miúsic, Spotifái, Ámazon Pódcasts y Díser."),
+             ("Y consigan en Amazon los libros de Wilfredo Gallego Penedo: Blindaje digital y Tu vida en el limbo digital.", "Y consigan en Ámazon los libros de Wilfredo Gallego Penedo: Blindaje digital, y Tu vida en el limbo digital.")]),
+]
