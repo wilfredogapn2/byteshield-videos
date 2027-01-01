@@ -1,0 +1,26 @@
+# bloques: (id, [(texto en pantalla/subtítulo, texto hablado o None)])
+# 1 ene 2027: Zapier, intruso con la cuenta de un empleado consulta datos y configuración de Zaps (The Hacker News, 1 ene)
+B = [
+ ("gancho", [("Entraron con la cuenta de un empleado, y vieron las claves de sus clientes.", None)]),
+ ("intro", [("Le ha pasado a Zapier, la plataforma que conecta aplicaciones para automatizar tareas.", "Le ha pasado a Sápier, la plataforma que conecta aplicaciones para automatizar tareas."),
+            ("Ha confirmado que un intruso estuvo meses consultando datos de sus clientes.", None),
+            ("No dice a cuántos afecta. Avisará a quien tenga que hacer algo.", None)]),
+ ("como", [("¿Cómo entró? Con la cuenta de un empleado de Zapier.", "¿Cómo entró? Con la cuenta de un empleado de Sápier."),
+           ("Con ella abrió su herramienta interna de análisis.", None),
+           ("Y del 30 de marzo al 27 de julio consultó datos de clientes y la configuración de sus automatizaciones.", "Y del treinta de marzo al veintisiete de julio, consultó datos de clientes y la configuración de sus automatizaciones.")]),
+ ("roba", [("¿Qué vio? Nombres, correos, contraseñas cifradas que no se pueden leer, y parte de los mensajes a soporte.", None),
+           ("Y lo más grave: las claves que los clientes escribieron a mano dentro de sus automatizaciones.", None),
+           ("Claves de acceso, tokens y contraseñas, en pasos de webhooks, de código o en direcciones web.", "Claves de acceso, tókens y contraseñas, en pasos de uebjuks, de código, o en direcciones web.")]),
+ ("peligro", [("Esas claves no estaban en la caja fuerte de Zapier. Estaban a la vista, en la configuración.", "Esas claves no estaban en la caja fuerte de Sápier. Estaban a la vista, en la configuración."),
+              ("Y cada clave abre otra aplicación conectada.", None),
+              ("Zapier dice que hay que darlas todas por expuestas.", "Sápier dice que hay que darlas todas por expuestas."),
+              ("Las conexiones normales de aplicaciones no se vieron afectadas.", None)]),
+ ("quehacer", [("Qué hacer.", "Qué hacer:"),
+               ("Uno: cambien y anulen cualquier clave que pegaron dentro de un Zap.", "Uno: cambien y anulen cualquier clave que pegaron dentro de un sap."),
+               ("Dos: guárdenlas en las conexiones de aplicaciones, no en los pasos.", None),
+               ("Y tres: revisen los accesos raros en esas aplicaciones y activen la verificación en dos pasos en Zapier.", "Y tres: revisen los accesos raros en esas aplicaciones, y activen la verificación en dos pasos en Sápier."),
+               ("Guarden este vídeo y compártanlo.", None)]),
+ ("cierre", [("Si esta alerta les ha servido, síganos en todas las redes como @byte_shield.", "Si esta alerta les ha servido, síganos en todas las redes como Báit Shild."),
+             ("Escuchen el podcast Capa 8 en YouTube Music, Spotify, Amazon Podcasts y Deezer.", "Escuchen el pódcast capa ocho en Yutub Miúsic, Spotifái, Ámazon Pódcasts y Díser."),
+             ("Y consigan en Amazon los libros de Wilfredo Gallego Penedo: Blindaje digital y Tu vida en el limbo digital.", "Y consigan en Ámazon los libros de Wilfredo Gallego Penedo: Blindaje digital, y Tu vida en el limbo digital.")]),
+]

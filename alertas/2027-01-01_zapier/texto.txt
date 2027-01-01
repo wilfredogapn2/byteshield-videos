@@ -1,0 +1,5 @@
+🔑 Entraron con la cuenta de un empleado y vieron las claves de sus clientes
+Zapier confirma que un intruso pasó casi cuatro meses consultando datos de clientes y sus automatizaciones. Las claves y contraseñas pegadas a mano dentro de un Zap deben darse por expuestas.
+✅ Qué hacer: cambien esas claves, guárdenlas en las conexiones de aplicaciones y activen la verificación en dos pasos.
+📌 Guarden este vídeo y compártanlo.
+#byte_shield #ciberseguridad #Zapier #automatizacion #empresas
